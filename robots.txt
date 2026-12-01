@@ -13,3 +13,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://kuro.yoso.one/sitemap.xml

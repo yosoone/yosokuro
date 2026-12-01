@@ -3,16 +3,87 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Yosokuro</title>
-<meta name="robots" content="noindex">
-<meta name="description" content="Yosokuro: black-and-white photography of Japan by Yoso.">
+<title>Yosokuro · Black-and-white photographs of Japan by Yoso</title>
+<meta name="description" content="Black-and-white photographs of Japan by Yoso, shot on a Ricoh GR: night streets, trains, faces, cats and fireworks. Every photograph is available as a signed print.">
+<meta name="author" content="Yoso">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://kuro.yoso.one/">
+<link rel="icon" type="image/png" href="images/yoso-mark.png">
+<link rel="apple-touch-icon" href="images/yoso-mark.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Yosokuro">
-<meta property="og:description" content="Black-and-white photographs of Japan by Yoso.">
+<meta property="og:site_name" content="Yosokuro">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Yosokuro · Black-and-white photographs of Japan by Yoso">
+<meta property="og:description" content="Black-and-white photographs of Japan by Yoso, shot on a Ricoh GR: night streets, trains, faces, cats and fireworks. Every photograph is available as a signed print.">
 <meta property="og:url" content="https://kuro.yoso.one/">
 <meta property="og:image" content="https://kuro.yoso.one/img/full/r024804.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1590">
+<meta property="og:image:alt" content="From above: the long shadow of a palm frond across pale paving stones.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yosokuro · Black-and-white photographs of Japan by Yoso">
+<meta name="twitter:description" content="Black-and-white photographs of Japan by Yoso, shot on a Ricoh GR: night streets, trains, faces, cats and fireworks. Every photograph is available as a signed print.">
+<meta name="twitter:image" content="https://kuro.yoso.one/img/full/r024804.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://kuro.yoso.one/#website",
+   "url": "https://kuro.yoso.one/",
+   "name": "Yosokuro",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://hub.yoso.one/#yoso"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://hub.yoso.one/#yoso",
+   "name": "Yoso",
+   "url": "https://hub.yoso.one/",
+   "jobTitle": "Artist and photographer",
+   "homeLocation": {
+    "@type": "Place",
+    "name": "Miyazaki, Japan"
+   }
+  },
+  {
+   "@type": "ImageGallery",
+   "@id": "https://kuro.yoso.one/#gallery",
+   "url": "https://kuro.yoso.one/",
+   "name": "Yosokuro",
+   "description": "Black-and-white photographs of Japan by Yoso, shot on a Ricoh GR: night streets, trains, faces, cats and fireworks. Every photograph is available as a signed print.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://kuro.yoso.one/#website"
+   },
+   "author": {
+    "@id": "https://hub.yoso.one/#yoso"
+   },
+   "about": [
+    "Black-and-white photography",
+    "Street photography",
+    "Japan"
+   ],
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "contentUrl": "https://kuro.yoso.one/img/full/r024804.jpg",
+    "width": 2400,
+    "height": 1590,
+    "caption": "From above: the long shadow of a palm frond across pale paving stones.",
+    "creator": {
+     "@id": "https://hub.yoso.one/#yoso"
+    },
+    "creditText": "Yoso",
+    "copyrightNotice": "© Yoso"
+   }
+  }
+ ]
+}
+</script>
 <link rel="alternate" type="application/rss+xml" title="Yosokuro" href="https://kuro.yoso.one/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,6 +108,8 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box}
+/* Read by screen readers and search engines; the cover shows the same words */
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 html,body{height:100%}
 body{margin:0;background:var(--night);color:var(--bone);font:400 13px/1.6 var(--f-mono);-webkit-font-smoothing:antialiased;overflow:hidden}
 a{color:inherit}
@@ -459,9 +532,10 @@ body.sheet-open #zoomOutBtn svg{opacity:.3}
 </style>
 </head>
 <body>
+<h1 class="vh">Yosokuro: black-and-white photographs of Japan by Yoso</h1>
 <main id="reel" aria-label="Yosokuro photographs"></main>
 
-<div class="beta-tag"><span class="version" data-version>Beta 0.141</span></div>
+<div class="beta-tag"><span class="version" data-version>Beta 0.142</span></div>
 <div class="chrome top">
   <span class="brand"><a class="name" href="#" id="toStart">Yosokuro</a></span>
   <nav><button type="button" id="openIdx">Collection</button><button type="button" id="openPrints"><svg class="cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.5h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1L21 8H6.6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg><span class="pl">Prints<span id="pCount"></span></span></button><button type="button" id="openInfo">Info</button></nav>
@@ -601,10 +675,11 @@ reel.insertAdjacentHTML("beforeend",`<section class="title cover" data-k="" data
 const ORDER=CH.flatMap(c=>c.f);
 const sheet=document.getElementById("sheet");
 sheet.innerHTML=`<div class="rows">${ORDER.map(id=>`<a class="m" href="#f-${id}" data-go="${id}" style="--r:${R[id]}" aria-label="Frame ${label(id)}"><i></i><img data-src="img/mini/${id}.jpg" alt=""></a>`).join("")}</div>`;
+const CHOF={};(window.YOSOKURO.CH||[]).forEach(c=>c.f.forEach(f=>CHOF[f]=c));
 ORDER.forEach((id,i)=>{
   const s=document.createElement("section");s.className="frame";s.id="f-"+id;s.dataset.id=id;
   s.dataset.k="";s.dataset.no=label(id);s.dataset.n=pad(i+1)+" / "+total;
-  s.innerHTML=`<img alt="Photograph, frame ${label(id)}" data-src="img/full/${id}.jpg">`;
+  const ch=CHOF[id];s.innerHTML=`<img alt="${ch?ch.e+" ("+ch.k+"): ":""}black-and-white photograph of Japan by Yoso, frame ${label(id)}" data-src="img/full/${id}.jpg">`;
   reel.appendChild(s);
 });
 

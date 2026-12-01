@@ -21,9 +21,17 @@
 2. Make a 960 px copy of each for the grid, and a 400 px copy for the contact sheet.
 3. Name both copies after the frame number in lower case without the underscore (`_R025300.jpg` becomes `r025300.jpg`) and put them in `img/full/`, `img/thumb/` and `img/mini/`.
 4. In `assets/works.js`, add the frame's width ÷ height to `R` and its name to a chapter's list in `CH`, where its position sets the order. A new chapter is one more line in `CH`.
-5. Add an item for each new frame to `feed.xml`, then publish with `python3 release.py "What changed"`.
+5. Add an item for each new frame to `feed.xml`, run `python3 sitemap.py` so search engines see the new photographs, then publish with `python3 release.py "What changed"`.
 - `feed.xml` — RSS feed, one item per photograph
 - `CNAME` — custom domain for GitHub Pages
+- `sitemap.xml` — tells search engines about the home page and every photograph; written by `sitemap.py` from `assets/works.js`, never by hand
+
+## Search engines
+
+- The home page is open to search engines; `classic.html` and `full.html` stay hidden (`noindex`) so they don't compete with it.
+- Title, description, social-card tags and structured data (who made the site and the photographs) sit at the top of `index.html`. The description is a draft for Yoso to rewrite.
+- `robots.txt` lets search engines in, blocks AI training crawlers, and points to `sitemap.xml`.
+- After a change: in Google Search Console and Bing Webmaster Tools (property `kuro.yoso.one`), submit `https://kuro.yoso.one/sitemap.xml` and ask for the home page to be re-crawled.
 
 © Yoso. All photographs are copyright and may not be reused without permission.
 
